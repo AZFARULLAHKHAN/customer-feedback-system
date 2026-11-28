@@ -1,0 +1,2 @@
+# Place trained Joblib model artifacts here by running:
+# python backend/training/train_model.py

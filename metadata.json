@@ -1,0 +1,8 @@
+{
+  "name": "AI-Powered Customer Feedback Intelligence System",
+  "description": "Full-stack customer feedback analytics platform combining Machine Learning sentiment classification, aspect-based NLP insights, SQLite storage, and Google Gemini executive reporting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
